@@ -1,0 +1,14 @@
+[project]
+name = "GroupAdmin"
+version = "1.0.0"
+description = "群管插件：撤回、踢人禁言、入群邀请/申请审批、退群与群设置（依赖 OneBotUID 的协议端连接）"
+authors = [
+    {name = "xxuan"},
+]
+dependencies = []
+requires-python = ">=3.11"
+readme = "README.md"
+license = {text = "MIT"}
+
+[tool.pdm]
+distribution = false
